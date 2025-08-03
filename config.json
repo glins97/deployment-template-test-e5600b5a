@@ -1,0 +1,26 @@
+{
+  "project": {
+    "name": "test-e5600b5a",
+    "description": "Automated test deployment",
+    "domain": "test-e5600b5a.test-domain.com"
+  },
+  "aws": {
+    "region": "us-east-1",
+    "profile": "default"
+  },
+  "environments": ["dev", "hml", "prd"],
+  "infrastructure": {
+    "instance_types": {
+      "dev": "t4g.micro",
+      "hml": "t4g.micro", 
+      "prd": "t4g.small"
+    }
+  },
+  "deployment": {
+    "branches": {
+      "production": "prd",
+      "staging": "hml", 
+      "development": "dev"
+    }
+  }
+}
